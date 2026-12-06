@@ -47,7 +47,7 @@ Whatever you choose, tell us what would change on real photos.
 ## Get started
 
 ```bash
-python data/generate.py --me your.email@example.com   # use the email your invitation was sent to
+python data/generate.py --me vibhanshu3105@gmail.com   # use the email your invitation was sent to
 pip install -r requirements.txt
 python -m pytest            # the sample tests: they fail until you write your code
 ```
@@ -133,7 +133,7 @@ understand beats clever code you can't explain. Good luck.
 4. Generate the dataset using your invitation email:
 
    ```bash
-   python data/generate.py --me your.email@example.com
+   python data/generate.py --me vibhanshu3105@gmail.com
    ```
 
 5. Run the tests:
